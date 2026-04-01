@@ -1,0 +1,70 @@
+﻿body{
+font-family:Georgia, Cambria, Times, "Times New Roman";
+background-color: #EAC4F2;
+background-image:url("nieve31.jpg");
+background-size:cover;
+}
+h1{
+color:#8509F2;
+text-align:center;
+}
+
+#carta{
+margin-top:100px;
+font-size: x-large;
+font-style: oblique;
+color:#CBEDF2;
+text-align:justify;
+}
+
+img{
+float:right;
+margin-left: 20px;
+}
+
+p{
+margin: 5px;
+Font-family: sant-self, serif;
+}
+
+h2.datos{
+color:#8509F2;
+margin-top:100px;}
+
+hr{
+background-color:#EA77EA;
+height:5px;
+}
+
+#datos{
+margin-top:50px;
+font-size:120%;
+color:#CBEDF2;
+}
+h2{
+color:#8509F2;
+margin-top:60px;}
+
+table{
+margin-top:50px;
+margin-left:100px;
+color:#CBEDF2;
+font-size:120%;
+width:100%;
+}
+
+table.formacion{
+margin-top:50px;
+margin-left:100px;
+color:#CBEDF2;
+font-size:120%;
+width:80%;
+}
+#comple{
+color:#CBEDF2;
+font-size:120%;
+}
+
+
+
+
